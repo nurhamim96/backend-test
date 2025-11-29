@@ -57,8 +57,6 @@ java -jar target/backendtest-0.0.1-SNAPSHOT.jar
 
 ## 🧪 Endpoints
 Jalankan app lalu buka:
-```
 👉 **[Swagger UI](http://localhost:8181/swagger-ui.html)**
-```
 
 
